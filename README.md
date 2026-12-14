@@ -17,9 +17,9 @@ Computer Science undergraduate at **Netaji Subhas University of Technology, New 
 
 <div align="center">
 
-| DSA Problems Solved | Featured Projects | Juniors Mentored |
-| :---: | :---: | :---: |
-| **800+** | **4** | **150+** |
+| DSA Problems Solved | Featured Projects
+| :---: | :---: 
+| **800+** | **10+** 
 
 </div>
 
